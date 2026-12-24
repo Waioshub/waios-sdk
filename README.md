@@ -4,4 +4,4 @@ Portable interfaces for WAIOS community integrations. Initial implementation: ve
 
 Run `python3 -m unittest discover -s tests` from the repository root.
 
-See [Community](https://github.com/Waioshub/waios-community) for collaboration. Licensing pending; private preparation.
+See [Community](https://github.com/Waioshub/waios-community) for collaboration. Licensed under [Apache 2.0](LICENSE).
